@@ -1,0 +1,6 @@
+[
+  {"id": "TX-101", "type": "  payment ", "amount": 250.0, "currency": "USD", "status": "SUCCESS"},
+  {"id": "TX-102", "type": "transfer", "amount": 100.0, "currency": "EUR", "status": "FAILED"},
+  {"id": "TX-103", "type": "  refund ", "amount": 4200.0, "currency": "UAH", "status": "SUCCESS"},
+  {"id": "TX-104", "type": "payment", "amount": 150.0, "currency": "EUR", "status": "SUCCESS"}
+]
