@@ -1,0 +1,7 @@
+[
+  {"id": 1, "title": "  python basics  ", "category": "Python", "enrollments": [80, 75]},
+  {"id": 2, "title": "sql fundamentals", "category": "Databases", "enrollments": [120, 90]},
+  {"id": 3, "title": "functional python", "category": "Python", "enrollments": [95, 85]},
+  {"id": 4, "title": "html & css", "category": "Web", "enrollments": [40, 35]},
+  {"id": 5, "title": "algorithms", "category": "CS", "enrollments": [130, 100]}
+]

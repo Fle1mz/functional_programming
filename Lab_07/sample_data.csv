@@ -1,0 +1,3 @@
+id,status,currency,amount
+T1,succeeded,USD,100.0
+T2,failed,EUR,200.0

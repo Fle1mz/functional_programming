@@ -1,0 +1,6 @@
+[
+  {"id": "T1", "status": "succeeded", "currency": "USD", "amount": 100.0},
+  {"id": "T2", "status": "failed", "currency": "EUR", "amount": 200.0},
+  {"id": "T3", "status": "succeeded", "currency": "EUR", "amount": 50.0},
+  {"id": "T4", "status": "succeeded", "currency": "UAH", "amount": 1500.0}
+]
