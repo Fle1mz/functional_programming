@@ -1,4 +1,0 @@
-id,type,amount,currency,status
-TX-201,  payment ,300.0,USD,SUCCESS
-TX-202,withdrawal,50.0,USD,PENDING
-TX-203,transfer,200.0,EUR,SUCCESS
